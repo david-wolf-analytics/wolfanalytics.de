@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Ads Conversion-Tracking &amp; Enhanced Conversions einrichten | Wolf Analytics</title>
+<meta name="description" content="Ich richte Google-Ads-Conversion-Tracking und Enhanced Conversions ein oder repariere sie: über den Google Tag Manager, mit korrekten Werten, Consent Mode v2 und sauberem Abgleich mit GA4 und Shop.">
+<link rel="canonical" href="https://wolfanalytics.de/conversion-tracking.html">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Wolf Analytics">
+<meta property="og:title" content="Google Ads Conversion-Tracking &amp; Enhanced Conversions einrichten | Wolf Analytics">
+<meta property="og:description" content="Ich richte Google-Ads-Conversion-Tracking und Enhanced Conversions ein oder repariere sie: über den Google Tag Manager, mit korrekten Werten, Consent Mode v2 und sauberem Abgleich mit GA4 und Shop.">
+<meta property="og:url" content="https://wolfanalytics.de/conversion-tracking.html">
+<meta property="og:image" content="https://wolfanalytics.de/img/logo-dunkel.png">
+<link rel="icon" href="img/icon.png">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Service", "name": "Google Ads Conversion-Tracking und Enhanced Conversions", "description": "Ich richte Google-Ads-Conversion-Tracking und Enhanced Conversions ein oder repariere sie: über den Google Tag Manager, mit korrekten Werten, Consent Mode v2 und sauberem Abgleich mit GA4 und Shop.", "url": "https://wolfanalytics.de/conversion-tracking.html", "provider": {"@type": "ProfessionalService", "name": "Wolf Analytics", "url": "https://wolfanalytics.de/", "email": "david@wolfanalytics.de", "areaServed": ["DE", "AT", "CH"], "address": {"@type": "PostalAddress", "addressLocality": "Nottuln", "postalCode": "48301", "addressCountry": "DE"}}, "areaServed": ["DE", "AT", "CH"]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie stark dürfen Google Ads, GA4 und Shop voneinander abweichen?", "acceptedAnswer": {"@type": "Answer", "text": "Ganz gleich werden sie nie sein, weil jedes System anders zählt und zuordnet. Abweichungen von 5 bis 15 Prozent sind normal, besonders mit Cookie-Banner. Liegen sie deutlich darüber, lohnt sich ein genauer Blick."}}, {"@type": "Question", "name": "Brauche ich Enhanced Conversions?", "acceptedAnswer": {"@type": "Answer", "text": "Bei Shops und bei Formularen mit E-Mail-Feld fast immer. Sie verbessern die Zuordnung spürbar und sind schnell eingerichtet, wenn die Datenbasis stimmt."}}, {"@type": "Question", "name": "Sind Enhanced Conversions DSGVO-konform?", "acceptedAnswer": {"@type": "Answer", "text": "Sie werden nur mit Einwilligung gesendet und die Daten werden vor der Übertragung gehasht. Du musst sie in deiner Datenschutzerklärung erwähnen. Eine Rechtsberatung ersetze ich nicht, aber ich sage dir, worauf du achten solltest."}}, {"@type": "Question", "name": "Google-Ads-Tag oder GA4-Import?", "acceptedAnswer": {"@type": "Answer", "text": "Für Käufe empfehle ich in der Regel das native Google-Ads-Conversion-Tag, weil es schneller und genauer misst. GA4-Importe sind sinnvoll für Ziele, die du ohnehin in GA4 sauber erfasst. Wichtig ist, dass nicht beides gleichzeitig als primäre Conversion zählt."}}, {"@type": "Question", "name": "Was ist mit Offline-Conversions?", "acceptedAnswer": {"@type": "Answer", "text": "Wenn aus Anfragen erst später Kunden werden, kann man das per Offline-Conversion-Import zurückmelden. Das richte ich gern mit dir ein, wenn dein CRM die nötigen Daten hat."}}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://wolfanalytics.de/"}, {"@type": "ListItem", "position": 2, "name": "Leistungen", "item": "https://wolfanalytics.de/leistungen.html"}, {"@type": "ListItem", "position": 3, "name": "Conversion-Tracking", "item": "https://wolfanalytics.de/conversion-tracking.html"}]}
+</script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+</script>
+<script src="consent.js" defer></script>
+<script src="track.js" defer></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="./"><img src="img/logo-dunkel.png" alt="Wolf Analytics" onerror="this.outerHTML='<span>WOLF<small>ANALYTICS</small></span>'"></a>
+  <button class="menu-toggle" aria-label="Menü" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button>
+  <nav class="main"><a href="index.html">Start</a><a href="leistungen.html">Leistungen</a><a href="ratgeber.html">Ratgeber</a><a href="ueber-mich.html">Über mich</a><a href="kontakt.html" class="cta-nav">Kontakt</a></nav>
+</div></header>
+<main>
+<section class="page-head" data-section="hero"><div class="wrap hero-grid">
+  <div><div class="crumbs"><a href="index.html">Start</a> › <a href="leistungen.html">Leistungen</a> › Conversion-Tracking</div><span class="eyebrow">Conversion-Tracking</span><h1>Google Ads Conversion-Tracking und Enhanced Conversions</h1><p>Conversions sind das wichtigste Signal für Google Ads. Ich sorge dafür, dass jede echte Anfrage und jeder Kauf ankommt, einmal und mit dem richtigen Wert.</p>
+  <a class="btn" href="mailto:david@wolfanalytics.de?subject=Anfrage%3A%20Conversion-Tracking&body=Hallo%20David%2C%0A%0Aes%20geht%20um%3A%20Conversion-Tracking%0A%0AWebsite%20/%20Shop%3A%20%0AShopsystem%20%28z.%20B.%20Shopware%2C%20Shopify%2C%20WooCommerce%29%3A%20%0AWas%20mir%20an%20den%20Zahlen%20komisch%20vorkommt%3A%20%0A%0AWie%20ich%20auf%20dich%20aufmerksam%20geworden%20bin%20%28Google%2C%20LinkedIn%2C%20Empfehlung%2C%20Plattform%2C%20...%29%3A%20%0A%0AViele%20Gr%C3%BC%C3%9Fe%0A" data-track="email" style="margin-top:20px">Kostenloses Erstgespräch</a></div>
+  <img class="hero-img" src="img/illu/tracking.svg" alt="" width="400" height="260">
+</div></section>
+<section data-section="intro"><div class="wrap"><div class="split"><div class="article"><h2 style="margin-top:0">Warum falsche Conversions so teuer sind</h2>
+<p>Google Ads entscheidet bei jeder Auktion neu, wie viel es für einen Klick bietet. Grundlage sind die Conversions, die du zurückmeldest. Fehlen Conversions, sehen gute Kampagnen schlecht aus und werden gedrosselt. Werden sie doppelt gezählt oder mit zu hohen Werten gemeldet, bietet Google zu aggressiv und gibt dein Budget für die falschen Nutzer aus.</p>
+<p>Besonders tückisch ist das bei automatischen Gebotsstrategien wie Ziel-ROAS oder Conversions maximieren. Die arbeiten nur so gut wie die Daten, mit denen du sie fütterst.</p>
+<h2>Enhanced Conversions: mehr Daten trotz Cookie-Banner</h2>
+<p>Mit erweiterten Conversions (Enhanced Conversions) überträgt dein Tag zusätzlich eigene Kundendaten wie die E-Mail-Adresse, aber nur gehasht, also verschlüsselt nach dem SHA-256-Verfahren. Google kann die Conversion damit einem angemeldeten Nutzer zuordnen, auch wenn ein Cookie fehlt. Das verbessert die Messung spürbar.</p>
+<p>Richtig umgesetzt heißt: nur mit Einwilligung, mit sauber ausgelesenen Daten und abgestimmt auf deine Datenschutzerklärung. Genau das richte ich ein.</p></div><div class="card"><h3>Was ich einrichte oder prüfe</h3><ul class="check"><li>Messkonzept: Welche Aktionen sind primäre, welche sekundäre Conversions?</li><li>Conversion-Tags über den Google Tag Manager statt fest im Code</li><li>Korrekte Werte: netto oder brutto, mit oder ohne Versand, richtige Währung</li><li>Transaktions-ID gegen Doppelzählungen</li><li>Enhanced Conversions für Web inklusive Datenerfassung</li><li>Conversion-Linker und Consent Mode v2</li><li>Import von GA4-Schlüsselereignissen, wo es sinnvoll ist</li><li>Abgleich mit Shop-Backend oder CRM</li><li>Dokumentation aller Conversions</li></ul></div></div></div></section><section class="soft" data-section="errors"><div class="wrap"><h2>Typische Fehler, die ich finde</h2><p class='intro'>Aus Tracking-Checks bei Shops und Dienstleistern.</p><div class="grid c3"><div class="card"><h3>Doppelte Käufe</h3><p>Das Purchase-Event feuert beim Neuladen der Bestellbestätigung erneut, oder Google-Ads-Tag und GA4-Import zählen beide als primäre Conversion.</p></div><div class="card"><h3>Falsche Werte</h3><p>Brutto statt netto, Versandkosten inklusive, Komma statt Punkt im Wert oder die falsche Währung in einem Länder-Shop.</p></div><div class="card"><h3>Verlorene Anfragen</h3><p>Formulare, die per AJAX absenden, lösen keinen Seitenaufruf aus. Der Trigger auf die Danke-Seite greift dann nie.</p></div><div class="card"><h3>Zu viele Ziele</h3><p>Klicks auf E-Mail, Telefon, Scrolltiefe und Käufe zählen alle gleich viel. Die Gebotsstrategie weiß nicht, was wirklich zählt.</p></div><div class="card"><h3>Consent falsch verdrahtet</h3><p>Tags warten nicht auf die Einwilligung, oder sie feuern auch nach Zustimmung nie, weil das Update nicht ankommt.</p></div><div class="card"><h3>Enhanced Conversions ohne Daten</h3><p>Aktiviert, aber die E-Mail-Adresse wird nicht gefunden. In der Diagnose steht dann eine niedrige Abdeckung.</p></div></div></div></section><section data-section="process"><div class="wrap"><h2>So läuft es ab</h2><div class="grid c3"><div class="card"><span class="num">1</span><h3>Bestandsaufnahme</h3><p>Ich schaue mir Google Ads, Tag Manager, GA4 und Shop an und gleiche die Zahlen der letzten Wochen ab.</p></div><div class="card"><span class="num">2</span><h3>Umsetzung</h3><p>Ich richte die Conversions ein oder korrigiere sie und teste jede Aktion im Vorschaumodus und mit echten Testbestellungen oder Anfragen.</p></div><div class="card"><span class="num">3</span><h3>Kontrolle</h3><p>Nach ein bis zwei Wochen prüfe ich, ob die Zahlen in Google Ads, GA4 und Shop zusammenpassen.</p></div></div></div></section>
+<section data-section="faq"><div class="wrap narrow">
+  <h2>Häufige Fragen</h2>
+  <details class='faq'><summary>Wie stark dürfen Google Ads, GA4 und Shop voneinander abweichen?</summary><p>Ganz gleich werden sie nie sein, weil jedes System anders zählt und zuordnet. Abweichungen von 5 bis 15 Prozent sind normal, besonders mit Cookie-Banner. Liegen sie deutlich darüber, lohnt sich ein genauer Blick.</p></details><details class='faq'><summary>Brauche ich Enhanced Conversions?</summary><p>Bei Shops und bei Formularen mit E-Mail-Feld fast immer. Sie verbessern die Zuordnung spürbar und sind schnell eingerichtet, wenn die Datenbasis stimmt.</p></details><details class='faq'><summary>Sind Enhanced Conversions DSGVO-konform?</summary><p>Sie werden nur mit Einwilligung gesendet und die Daten werden vor der Übertragung gehasht. Du musst sie in deiner Datenschutzerklärung erwähnen. Eine Rechtsberatung ersetze ich nicht, aber ich sage dir, worauf du achten solltest.</p></details><details class='faq'><summary>Google-Ads-Tag oder GA4-Import?</summary><p>Für Käufe empfehle ich in der Regel das native Google-Ads-Conversion-Tag, weil es schneller und genauer misst. GA4-Importe sind sinnvoll für Ziele, die du ohnehin in GA4 sauber erfasst. Wichtig ist, dass nicht beides gleichzeitig als primäre Conversion zählt.</p></details><details class='faq'><summary>Was ist mit Offline-Conversions?</summary><p>Wenn aus Anfragen erst später Kunden werden, kann man das per Offline-Conversion-Import zurückmelden. Das richte ich gern mit dir ein, wenn dein CRM die nötigen Daten hat.</p></details>
+</div></section>
+<section class="soft" data-section="related"><div class="wrap">
+  <h2>Passend dazu</h2>
+  <div class="grid c3"><a class="card svc" href="leistungen.html#tracking-check"><span class="tag">Leistung</span><h3>Tracking-Check</h3><p>Dein komplettes Setup geprüft, mit Ampel-Report. 490 € Festpreis.</p><span class="svc-more">Weiterlesen →</span></a><a class="card svc" href="consent-mode-v2.html"><span class="tag">Leistung</span><h3>Consent Mode v2</h3><p>Banner und Google sauber verbunden.</p><span class="svc-more">Weiterlesen →</span></a><a class="card svc" href="ratgeber-google-ads-conversions-nicht-erfasst.html"><span class="tag">Ratgeber</span><h3>Google-Ads-Conversions werden nicht erfasst</h3><p>Die häufigsten Ursachen und wie du sie findest.</p><span class="svc-more">Weiterlesen →</span></a></div>
+</div></section>
+<section data-section="cta"><div class="wrap"><div class="cta-band">
+  <div><h2>Passt das zu deinem Projekt?</h2><p>15 Minuten, kostenlos und unverbindlich. Wir klären, was du brauchst und was es kostet.</p></div>
+  <a class="btn" href="mailto:david@wolfanalytics.de?subject=Anfrage%3A%20Conversion-Tracking&body=Hallo%20David%2C%0A%0Aes%20geht%20um%3A%20Conversion-Tracking%0A%0AWebsite%20/%20Shop%3A%20%0AShopsystem%20%28z.%20B.%20Shopware%2C%20Shopify%2C%20WooCommerce%29%3A%20%0AWas%20mir%20an%20den%20Zahlen%20komisch%20vorkommt%3A%20%0A%0AWie%20ich%20auf%20dich%20aufmerksam%20geworden%20bin%20%28Google%2C%20LinkedIn%2C%20Empfehlung%2C%20Plattform%2C%20...%29%3A%20%0A%0AViele%20Gr%C3%BC%C3%9Fe%0A" data-track="email">Schreib mir eine Mail</a>
+</div></div></section>
+</main>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>Wolf Analytics</h4><p style="margin:0">David Wolf · Google Ads Freelancer und Tracking-Spezialist aus Nottuln im Münsterland. Für Online-Shops, KMU und Agenturen in ganz Deutschland, Österreich und der Schweiz.</p></div>
+    <div class="footer-links"><h4>Leistungen</h4><a href="google-ads-freelancer.html">Google Ads Freelancer</a><a href="conversion-tracking.html">Conversion-Tracking</a><a href="consent-mode-v2.html">Consent Mode v2</a><a href="server-side-tracking.html">Server-Side Tracking</a><a href="shopware-tracking.html">Shopware-Tracking</a><a href="leistungen.html#tracking-check">Tracking-Check</a></div>
+    <div class="footer-links"><h4>Ratgeber</h4><a href="ratgeber-google-ads-conversions-nicht-erfasst.html">Conversions werden nicht erfasst</a><a href="ratgeber-consent-mode-v2-pruefen.html">Consent Mode v2 prüfen</a><a href="ratgeber-ga4-kaeufe-ohne-umsatz.html">Käufe ohne Umsatz in GA4</a></div>
+    <div class="footer-links"><h4>Kontakt</h4><a href="mailto:david@wolfanalytics.de">david@wolfanalytics.de</a><a href="https://www.linkedin.com/in/david-wolf-tracking" target="_blank" rel="noopener">LinkedIn</a><a href="kontakt.html">Kontaktseite</a></div>
+  </div>
+  <div class="bottom">
+    <div>© 2026 Wolf Analytics · David Wolf · Nottuln</div>
+    <div><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><button type="button" class="linklike" data-open-consent>Cookie-Einstellungen</button></div>
+  </div>
+</div></footer>
+</body>
+</html>

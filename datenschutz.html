@@ -21,13 +21,14 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
 </script>
 <script src="consent.js" defer></script>
+<script src="track.js" defer></script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="site"><div class="wrap">
   <a class="brand" href="./"><img src="img/logo-dunkel.png" alt="Wolf Analytics" onerror="this.outerHTML='<span>WOLF<small>ANALYTICS</small></span>'"></a>
   <button class="menu-toggle" aria-label="Menü" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button>
-  <nav class="main"><a href="index.html">Start</a><a href="leistungen.html">Leistungen</a><a href="ueber-mich.html">Über mich</a><a href="kontakt.html">Kontakt</a></nav>
+  <nav class="main"><a href="index.html">Start</a><a href="leistungen.html">Leistungen</a><a href="ratgeber.html">Ratgeber</a><a href="ueber-mich.html">Über mich</a><a href="kontakt.html" class="cta-nav">Kontakt</a></nav>
 </div></header>
 <main>
 <section class="page-head"><div class="wrap"><h1>Datenschutzerklärung</h1></div></section>
@@ -61,8 +62,16 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 
 </main>
 <footer class="site"><div class="wrap">
-  <div>© 2026 Wolf Analytics · David Wolf · Nottuln</div>
-  <div><a href="kontakt.html">Kontakt</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><button type="button" class="linklike" data-open-consent>Cookie-Einstellungen</button></div>
+  <div class="cols">
+    <div><h4>Wolf Analytics</h4><p style="margin:0">David Wolf · Google Ads Freelancer und Tracking-Spezialist aus Nottuln im Münsterland. Für Online-Shops, KMU und Agenturen in ganz Deutschland, Österreich und der Schweiz.</p></div>
+    <div class="footer-links"><h4>Leistungen</h4><a href="google-ads-freelancer.html">Google Ads Freelancer</a><a href="conversion-tracking.html">Conversion-Tracking</a><a href="consent-mode-v2.html">Consent Mode v2</a><a href="server-side-tracking.html">Server-Side Tracking</a><a href="shopware-tracking.html">Shopware-Tracking</a><a href="leistungen.html#tracking-check">Tracking-Check</a></div>
+    <div class="footer-links"><h4>Ratgeber</h4><a href="ratgeber-google-ads-conversions-nicht-erfasst.html">Conversions werden nicht erfasst</a><a href="ratgeber-consent-mode-v2-pruefen.html">Consent Mode v2 prüfen</a><a href="ratgeber-ga4-kaeufe-ohne-umsatz.html">Käufe ohne Umsatz in GA4</a></div>
+    <div class="footer-links"><h4>Kontakt</h4><a href="mailto:david@wolfanalytics.de">david@wolfanalytics.de</a><a href="https://www.linkedin.com/in/david-wolf-tracking" target="_blank" rel="noopener">LinkedIn</a><a href="kontakt.html">Kontaktseite</a></div>
+  </div>
+  <div class="bottom">
+    <div>© 2026 Wolf Analytics · David Wolf · Nottuln</div>
+    <div><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><button type="button" class="linklike" data-open-consent>Cookie-Einstellungen</button></div>
+  </div>
 </div></footer>
 </body>
 </html>
