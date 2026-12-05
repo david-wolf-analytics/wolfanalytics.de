@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consent Mode v2 prüfen: Anleitung in 5 Schritten | Wolf Analytics</title>
+<meta name="description" content="Mit ein paar Minuten und dem Browser kannst du selbst testen, ob dein Cookie-Banner richtig mit Google spricht.">
+<link rel="canonical" href="https://wolfanalytics.de/ratgeber-consent-mode-v2-pruefen.html">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Wolf Analytics">
+<meta property="og:title" content="Consent Mode v2 prüfen: Anleitung in 5 Schritten | Wolf Analytics">
+<meta property="og:description" content="Mit ein paar Minuten und dem Browser kannst du selbst testen, ob dein Cookie-Banner richtig mit Google spricht.">
+<meta property="og:url" content="https://wolfanalytics.de/ratgeber-consent-mode-v2-pruefen.html">
+<meta property="og:image" content="https://wolfanalytics.de/img/logo-dunkel.png">
+<link rel="icon" href="img/icon.png">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "Consent Mode v2 prüfen in 5 Schritten", "description": "Mit ein paar Minuten und dem Browser kannst du selbst testen, ob dein Cookie-Banner richtig mit Google spricht.", "url": "https://wolfanalytics.de/ratgeber-consent-mode-v2-pruefen.html", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "inLanguage": "de", "author": {"@type": "Person", "name": "David Wolf", "url": "https://wolfanalytics.de/ueber-mich.html"}, "publisher": {"@type": "Organization", "name": "Wolf Analytics", "logo": {"@type": "ImageObject", "url": "https://wolfanalytics.de/img/icon.png"}}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://wolfanalytics.de/"}, {"@type": "ListItem", "position": 2, "name": "Ratgeber", "item": "https://wolfanalytics.de/ratgeber.html"}, {"@type": "ListItem", "position": 3, "name": "Consent Mode v2 prüfen", "item": "https://wolfanalytics.de/ratgeber-consent-mode-v2-pruefen.html"}]}
+</script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+</script>
+<script src="consent.js" defer></script>
+<script src="track.js" defer></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="./"><img src="img/logo-dunkel.png" alt="Wolf Analytics" onerror="this.outerHTML='<span>WOLF<small>ANALYTICS</small></span>'"></a>
+  <button class="menu-toggle" aria-label="Menü" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button>
+  <nav class="main"><a href="index.html">Start</a><a href="leistungen.html">Leistungen</a><a href="ratgeber.html">Ratgeber</a><a href="ueber-mich.html">Über mich</a><a href="kontakt.html" class="cta-nav">Kontakt</a></nav>
+</div></header>
+<main>
+<section class="page-head" data-section="hero"><div class="wrap">
+  <div class="crumbs"><a href="index.html">Start</a> › <a href="ratgeber.html">Ratgeber</a> › Consent Mode v2 prüfen</div>
+  <h1 style="max-width:820px">Consent Mode v2 prüfen in 5 Schritten</h1>
+  <p>Viele Websites haben einen Cookie-Banner, aber ob der wirklich korrekt mit Google spricht, weiß kaum jemand. Mit dieser Anleitung kannst du das in wenigen Minuten selbst testen. Du brauchst nur Google Chrome.</p>
+  <p class="meta">Von David Wolf · Tracking-Spezialist · aktualisiert im Dezember 2026</p>
+</div></section>
+<section data-section="article"><div class="wrap"><article class="article">
+  <nav class="toc"><strong>Inhalt</strong><ol><li><a href="#grundlagen">Kurz erklärt: die vier Signale</a></li><li><a href="#schritt1">Schritt 1: Ausgangslage ohne Einwilligung</a></li><li><a href="#schritt2">Schritt 2: Standardwerte prüfen</a></li><li><a href="#schritt3">Schritt 3: Zustimmen und Update prüfen</a></li><li><a href="#schritt4">Schritt 4: Netzwerkanfragen prüfen</a></li><li><a href="#schritt5">Schritt 5: Ablehnen testen</a></li><li><a href="#fehler">Typische Fehlerbilder</a></li></ol></nav>
+  <h2 id="grundlagen">Kurz erklärt: die vier Signale</h2>
+<p>Der Consent Mode übersetzt die Entscheidung im Banner in vier Signale, die alle Google-Tags verstehen:</p>
+<table class="simple"><tr><th>Signal</th><th>Steuert</th></tr>
+<tr><td><code>analytics_storage</code></td><td>Cookies für Google Analytics</td></tr>
+<tr><td><code>ad_storage</code></td><td>Cookies für Google Ads</td></tr>
+<tr><td><code>ad_user_data</code></td><td>Senden von Nutzerdaten für Werbezwecke (neu in v2)</td></tr>
+<tr><td><code>ad_personalization</code></td><td>Personalisierte Werbung und Remarketing (neu in v2)</td></tr></table>
+<p>Jedes Signal steht entweder auf <code>denied</code> (abgelehnt) oder <code>granted</code> (erlaubt). Beim Laden der Seite muss ein Standardwert gesetzt werden, nach dem Klick im Banner ein Update.</p>
+
+<h2 id="schritt1">Schritt 1: Ausgangslage ohne Einwilligung</h2>
+<p>Öffne deine Website in einem Inkognito-Fenster, damit keine alte Einwilligung gespeichert ist. Der Banner sollte erscheinen. Klicke noch nichts an.</p>
+<p>Öffne die Entwicklertools mit F12 und wechsle zum Reiter <em>Application</em> (Anwendung) › <em>Cookies</em>. Dort sollten jetzt noch keine Cookies wie <code>_ga</code>, <code>_gcl_au</code> oder <code>_gcl_aw</code> stehen. Sind sie schon da, setzt ein Tag Cookies vor der Einwilligung.</p>
+
+<h2 id="schritt2">Schritt 2: Standardwerte prüfen</h2>
+<p>Öffne <code>tagassistant.google.com</code>, verbinde deine Website und lade die Seite. Klicke links auf das erste Ereignis, meist <em>Consent</em> oder <em>Initialization</em>, und dann auf den Reiter <em>Consent</em>.</p>
+<p>Dort siehst du die Spalte <em>On-page Default</em>. Alle vier Signale sollten hier für Besucher aus der EU auf <code>Denied</code> stehen. Steht dort nichts, fehlen die Standardwerte. Steht dort <code>Granted</code>, wird ohne Einwilligung getrackt.</p>
+<div class="callout"><p>Wichtig ist auch die Reihenfolge: Der Standardwert muss gesetzt werden, bevor irgendein Google-Tag feuert. Im Tag Assistant sollte das Consent-Ereignis ganz oben stehen.</p></div>
+
+<h2 id="schritt3">Schritt 3: Zustimmen und Update prüfen</h2>
+<p>Klicke im Banner auf „Alle akzeptieren“. Im Tag Assistant erscheint ein neues Ereignis. Im Reiter <em>Consent</em> siehst du jetzt die Spalte <em>On-page Update</em>. Alle Signale, denen du zugestimmt hast, sollten auf <code>Granted</code> stehen.</p>
+<p>Fehlt das Update, oder stehen <code>ad_user_data</code> und <code>ad_personalization</code> weiter auf <code>Denied</code>, obwohl du allem zugestimmt hast, ist dein Banner nicht vollständig auf Version 2 eingerichtet.</p>
+
+<h2 id="schritt4">Schritt 4: Netzwerkanfragen prüfen</h2>
+<p>Für den genauen Blick: Wechsle in den Entwicklertools zum Reiter <em>Network</em> und filtere nach <code>collect</code> (für GA4) oder <code>googleadservices</code> (für Google Ads). In jeder Anfrage steckt ein Parameter <code>gcs</code> und meist auch <code>gcd</code>, der den Consent-Status mitsendet.</p>
+<p><code>gcs=G111</code> bedeutet: Werbung und Analytics erlaubt. <code>gcs=G100</code> bedeutet: beides abgelehnt. Die Ziffern stehen für ad_storage und analytics_storage. Nach deiner Zustimmung sollte dort G111 stehen.</p>
+
+<h2 id="schritt5">Schritt 5: Ablehnen testen</h2>
+<p>Schließe das Inkognito-Fenster, öffne ein neues und klicke diesmal „Ablehnen“ oder „Nur notwendige“. Jetzt darf es je nach Modus zwei Ergebnisse geben:</p>
+<ul><li><strong>Basic Consent Mode:</strong> Es gehen gar keine Anfragen an Google raus.</li><li><strong>Advanced Consent Mode:</strong> Es gehen Anfragen raus, aber mit <code>gcs=G100</code> und ohne Cookies. Das sind die cookielosen Pings, mit denen Google Conversions modelliert.</li></ul>
+<p>Gehen Anfragen mit <code>G111</code> raus, obwohl du abgelehnt hast, ist etwas grundlegend falsch.</p>
+
+<h2 id="fehler">Typische Fehlerbilder</h2>
+<table class="simple"><tr><th>Beobachtung</th><th>Wahrscheinliche Ursache</th></tr>
+<tr><td>Cookies vor der Einwilligung</td><td>Tag fest im Theme eingebaut oder ohne Einwilligungsprüfung im GTM</td></tr>
+<tr><td>Kein Default im Tag Assistant</td><td>Banner lädt zu spät oder setzt keine Standardwerte</td></tr>
+<tr><td>Nach Zustimmung weiter Denied</td><td>Update fehlt oder Banner nutzt noch Consent Mode v1</td></tr>
+<tr><td>Nur zwei von vier Signalen</td><td>ad_user_data und ad_personalization fehlen (Version 1)</td></tr>
+<tr><td>Meta- oder LinkedIn-Pixel laden trotz Ablehnung</td><td>Nicht-Google-Tags reagieren nicht auf Consent Mode und brauchen eigene Trigger</td></tr></table>
+<div class="callout warn"><p>Dieser Test prüft die Technik. Ob dein Banner rechtlich alle Anforderungen erfüllt, etwa Texte, Gestaltung und Ablehnen-Button auf erster Ebene, ist eine eigene Frage, die du im Zweifel rechtlich klären lassen solltest.</p></div>
+  <div class="mini-cta" data-section="article-cta"><h3>Keine Zeit, das selbst zu prüfen?</h3><p>Ich prüfe deinen Consent Mode mit und ohne Einwilligung, korrigiere Banner und Tag Manager und dokumentiere das Ergebnis mit Screenshots.</p>
+  <a class="btn" href="mailto:david@wolfanalytics.de?subject=Anfrage%3A%20Consent%20Mode%20v2%20pr%C3%BCfen&body=Hallo%20David%2C%0A%0Aes%20geht%20um%3A%20Consent%20Mode%20v2%20pr%C3%BCfen%0A%0AWebsite%20/%20Shop%3A%20%0AShopsystem%20%28z.%20B.%20Shopware%2C%20Shopify%2C%20WooCommerce%29%3A%20%0AWas%20mir%20an%20den%20Zahlen%20komisch%20vorkommt%3A%20%0A%0AWie%20ich%20auf%20dich%20aufmerksam%20geworden%20bin%20%28Google%2C%20LinkedIn%2C%20Empfehlung%2C%20Plattform%2C%20...%29%3A%20%0A%0AViele%20Gr%C3%BC%C3%9Fe%0A" data-track="email">Schreib mir eine Mail</a> <a class="btn ghost" href="consent-mode-v2.html">Zur Leistung</a></div>
+</article></div></section>
+</main>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>Wolf Analytics</h4><p style="margin:0">David Wolf · Google Ads Freelancer und Tracking-Spezialist aus Nottuln im Münsterland. Für Online-Shops, KMU und Agenturen in ganz Deutschland, Österreich und der Schweiz.</p></div>
+    <div class="footer-links"><h4>Leistungen</h4><a href="google-ads-freelancer.html">Google Ads Freelancer</a><a href="conversion-tracking.html">Conversion-Tracking</a><a href="consent-mode-v2.html">Consent Mode v2</a><a href="server-side-tracking.html">Server-Side Tracking</a><a href="shopware-tracking.html">Shopware-Tracking</a><a href="leistungen.html#tracking-check">Tracking-Check</a></div>
+    <div class="footer-links"><h4>Ratgeber</h4><a href="ratgeber-google-ads-conversions-nicht-erfasst.html">Conversions werden nicht erfasst</a><a href="ratgeber-consent-mode-v2-pruefen.html">Consent Mode v2 prüfen</a><a href="ratgeber-ga4-kaeufe-ohne-umsatz.html">Käufe ohne Umsatz in GA4</a></div>
+    <div class="footer-links"><h4>Kontakt</h4><a href="mailto:david@wolfanalytics.de">david@wolfanalytics.de</a><a href="https://www.linkedin.com/in/david-wolf-tracking" target="_blank" rel="noopener">LinkedIn</a><a href="kontakt.html">Kontaktseite</a></div>
+  </div>
+  <div class="bottom">
+    <div>© 2026 Wolf Analytics · David Wolf · Nottuln</div>
+    <div><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><button type="button" class="linklike" data-open-consent>Cookie-Einstellungen</button></div>
+  </div>
+</div></footer>
+</body>
+</html>

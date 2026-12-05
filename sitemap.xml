@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wolfanalytics.de/</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://wolfanalytics.de/leistungen.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://wolfanalytics.de/tracking-setup.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://wolfanalytics.de/google-ads.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://wolfanalytics.de/analysen.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://wolfanalytics.de/google-unternehmensprofil.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://wolfanalytics.de/ueber-mich.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://wolfanalytics.de/kontakt.html</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://wolfanalytics.de/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wolfanalytics.de/leistungen.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wolfanalytics.de/google-ads-freelancer.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wolfanalytics.de/conversion-tracking.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wolfanalytics.de/consent-mode-v2.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wolfanalytics.de/server-side-tracking.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wolfanalytics.de/shopware-tracking.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wolfanalytics.de/tracking-setup.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wolfanalytics.de/analysen.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wolfanalytics.de/google-unternehmensprofil.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wolfanalytics.de/ratgeber.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wolfanalytics.de/ratgeber-google-ads-conversions-nicht-erfasst.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wolfanalytics.de/ratgeber-consent-mode-v2-pruefen.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wolfanalytics.de/ratgeber-ga4-kaeufe-ohne-umsatz.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wolfanalytics.de/ueber-mich.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wolfanalytics.de/kontakt.html</loc><lastmod>2026-12-05</lastmod></url>
 </urlset>
